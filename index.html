@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visa Status Check</title>
+    <link rel="stylesheet" href="index.css">
+    <style>
+        /* CSS will go here */
+        /* You should save this in a separate file (e.g., style.css) */
+        /* and link it: <link rel="stylesheet" href="style.css"> */
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-logo">
+            <img src="us_seal.png" alt="U.S. Seal" style="height: 60px;">
+        </div>
+        <div class="header-title">
+            U.S. DEPARTMENT of STATE
+            <br>
+            CONSULAR ELECTRONIC APPLICATION CENTER
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <button class="nav-button">BACK</button>
+        <span class="nav-current">VISA STATUS CHECK</span>
+    </nav>
+
+    <main class="container">
+        <h1>Visa Status Check</h1>
+        <p>Welcome! On this website, you can check your U.S. visa application status.</p>
+
+        <form id="visaCheckForm">
+            <div class="form-group">
+                <label for="visaApplicationType">Visa Application Type</label>
+                <select id="visaApplicationType" name="visaApplicationType">
+                    <option value="IV">IMMIGRANT VISA (IV)</option>
+                    <option value="NIV">NONIMMIGRANT VISA (NIV)</option>
+                </select>
+            </div>
+
+            <p>Please enter your Case Number.</p>
+
+            <div class="form-group">
+                <label for="immigrantVisaCaseNumber">Immigrant Visa Case Number</label>
+                <input type="text" id="immigrantVisaCaseNumber" name="immigrantVisaCaseNumber"
+                    placeholder="(e.g., MTL1999626025)" required>
+                <p class="note">NOTE: For applicants who completed their forms prior to January 1, 2022, please put NA
+                    into the Passport and Surname fields.</p>
+            </div>
+
+            <div class="form-group">
+                <label for="passportNumber">Passport Number</label>
+                <input type="text" id="passportNumber" name="passportNumber">
+            </div>
+
+            <div class="form-group">
+                <label for="surnameLetters">First 5 Letters of Surname</label>
+                <input type="text" id="surnameLetters" name="surnameLetters">
+            </div>
+
+            <div class="form-group captcha-group">
+                <label for="captchaCode">Enter the code as shown</label>
+                <input type="text" id="captchaCode" name="captchaCode" required>
+                <div class="captcha-controls">
+                    <span class="captcha-display">5K9A</span>
+                    <button type="button" class="captcha-reload">↻</button>
+                </div>
+            </div>
+           
+
+            <button type="submit" class="submit-button">
+                Submit <span class="arrow">▶</span>
+            </button>
+        </form>
+
+        <div id="resultArea" style="display:none; margin-top: 20px;">
+        </div>
+    </main>
+
+    <footer class="footer">
+        This site is managed by the Bureau of Consular Affairs, U.S. Department of State. External links to other
+        Internet sites should not be construed as an endorsement of the views contained therein.
+        <br>
+        <a href="#">Copyright Information</a> | <a href="#">Disclaimer</a>
+    </footer>
+
+    <script>
+        // JavaScript will go here
+        // You should save this in a separate file (e.g., script.js)
+        // and link it: <script src="script.js"></script>
+    </script>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,152 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+/* Header Styling (Red/Blue Banner) */
+.header {
+    background: linear-gradient(to right, #002868 0%, #002868 20%, #bf0a30 20%, #bf0a30 100%);
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+}
+
+.header-title {
+    margin-left: 15px;
+    font-size: 1.2em;
+    line-height: 1.2;
+    font-weight: bold;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #333;
+    padding: 5px 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.nav-button {
+    background-color: #a00;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+.nav-current {
+    background-color: #bf0a30; /* The darker red section */
+    padding: 5px 15px;
+    font-weight: bold;
+}
+
+/* Main Content Area */
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ccc;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #002868;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+}
+
+/* Form Styling */
+.form-group {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+select {
+    width: calc(100% - 12px);
+    padding: 8px;
+    border: 1px solid #aaa;
+    box-sizing: border-box;
+}
+
+.note {
+    font-size: 0.8em;
+    color: #555;
+    margin-top: 5px;
+}
+
+.captcha-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.captcha-group input {
+    width: 200px; /* Adjust as needed */
+    margin-right: 10px;
+}
+
+.captcha-controls {
+    display: flex;
+    align-items: center;
+    margin-top: 5px;
+}
+
+.captcha-display {
+    border: 1px solid #333;
+    padding: 5px 15px;
+    background-color: #eee;
+    font-style: italic;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.captcha-reload {
+    border: 1px solid #999;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.submit-button {
+    background-color: #bf0a30;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-top: 20px;
+    float: right;
+}
+
+.submit-button .arrow {
+    margin-left: 5px;
+}
+
+/* Footer */
+.footer {
+    background-color: #e0e0e0;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.8em;
+    border-top: 5px solid #002868;
+}
+
+.footer a {
+    color: #002868;
+    text-decoration: none;
+}
